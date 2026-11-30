@@ -53,6 +53,14 @@ Detail-oriented Network Security Engineer with **Cisco CCST Networking certifica
 
 ## 🚀 Featured Projects
 
+### 🛡️ **NetSentinel — Autonomous NOC/SOC Command Center** ✅ **v1.0.0 Released · CI Passing**
+> **Unified Network Incident Triage, STRIDE Threat Modeling, Cryptography Audit & Forensic Kill-Chain Command Center**  
+> **Tech:** Python, FastAPI, NetworkX, Pydantic, STRIDE, MITRE ATT&CK, Cisco IOS, AWS Security Groups, Typer & Rich, GitHub Actions  
+> **NOC Triage & Path Simulator:** Simulates L2–L7 packet traversal across 802.1Q trunks, IPsec VPNs, Cisco IOS ACLs, and AWS SGs; diagnoses OSI L1–L7 root causes (VLAN pruning, ACL blocks, DHCP exhaustion/rogue DHCP, DNS poisoning) and verifies auto-remediation on cloned topologies  
+> **STRIDE & Crypto Audit:** Detects plaintext protocols (`Telnet`, `SNMPv2c`, `SMBv1`), deprecated crypto (`TLS 1.0/1.1`, `3DES`, `MD5`, `DH2`), Cisco IOS hardening gaps, `0.0.0.0/0` AWS SG rules, and graph articulation-point Single Points of Failure  
+> **SOC Forensics:** Inspects phishing headers (SPF/DKIM/DMARC, Reply-To spoofing, lookalike URLs) and correlates DNS, C2 beacons, and lateral SMB events into MITRE ATT&CK kill chains with interactive Web UI, CLI, and Markdown executive reports  
+> **Repo:** [github.com/kavymakhesana07-droid/netsentinel-noc-soc](https://github.com/kavymakhesana07-droid/netsentinel-noc-soc)
+
 ### 🌐 **Enterprise Campus Network Lab** 🔧 **Configs validated · Packet Tracer testing in progress**
 > **Two-site enterprise network (HQ campus + branch) in Cisco IOS: segmentation, routing, secure branch connectivity and hardening**  
 > **Tech:** Cisco IOS, Packet Tracer, Python, GitHub Actions  
