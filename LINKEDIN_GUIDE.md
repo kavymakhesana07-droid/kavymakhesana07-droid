@@ -65,7 +65,7 @@ Add these one by one (LinkedIn verifies them):
 | Introduction to Modern AI | Cisco Networking Academy | Apr 2025 |
 | Ethical Hacker | Cisco Networking Academy | Apr 2025 |
 | Networking Basics | Cisco Networking Academy | Sep 2026 |
-| Network Defense | Cisco Networking Academy | Dec 2026 |
+| [Network Defense](https://www.credly.com/badges/b3dac8f2-3412-4f19-836d-e25083cd8226) | Cisco Networking Academy | Dec 2026 |
 
 ---
 
