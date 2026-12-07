@@ -109,8 +109,8 @@ Detail-oriented Network Security Engineer with **Cisco CCST Networking certifica
 | Degree | Institution | Period | Score |
 |--------|-------------|--------|-------|
 | **B.Tech Cyber Security** | Parul University, Vadodara | 2024 – 2028 | Pursuing |
-| **Higher Secondary (12th), Science** | P.P. Savani Chaitanya Vidhya Sankul, Surat | 2023 – 2024 | 63% |
-| **Secondary (10th)** | P.P. Savani Vidhya Bhavan, Surat | 2021 – 2022 | 83% |
+| **Higher Secondary (12th), Science** | P.P. Savani Chaitanya Vidhya Sankul, Surat | 2023 – 2024 | 66% |
+| **Secondary (10th)** | P.P. Savani Vidhya Bhavan, Surat | 2021 – 2022 | 88% |
 
 ---
 
