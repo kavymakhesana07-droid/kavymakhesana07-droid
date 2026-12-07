@@ -64,6 +64,8 @@ Add these one by one (LinkedIn verifies them):
 | JavaScript | Information Technology Specialists | Apr 2025 |
 | Introduction to Modern AI | Cisco Networking Academy | Apr 2025 |
 | Ethical Hacker | Cisco Networking Academy | Apr 2025 |
+| Networking Basics | Cisco Networking Academy | Sep 2026 |
+| Network Defense | Cisco Networking Academy | Dec 2026 |
 
 ---
 
