@@ -20,9 +20,9 @@ Detail-oriented Network Security Engineer with **Cisco CCST Networking certifica
 |---------------|--------|------|--------|
 | **Cisco Certified Support Technician (CCST) - Networking** | Cisco | Jan 2026 | ✅ **Certified** |
 | **ISC2 Candidate - Certified in Cybersecurity (CC)** | ISC2 | Mar 2026 – Mar 2027 | 🔄 **Active Candidate** |
-| **Cryptography and Network Security** (12-week, 61%) | NPTEL, IIT Kharagpur | May 2026 | ✅ **Completed** |
-| **AWS Academy Graduate - Cloud Foundations** (20 hrs) | Amazon Web Services | Jul 2026 | ✅ **Completed** |
-| **Complete Ethical Hacking Masterclass** (130 hrs) | Udemy | Jul 2026 | ✅ **Completed** |
+| **Cryptography and Network Security** | NPTEL, IIT Kharagpur | May 2026 | ✅ **Completed** |
+| **AWS Academy Graduate - Cloud Foundations** | Amazon Web Services | Jul 2026 | ✅ **Completed** |
+| **Complete Ethical Hacking Masterclass** | Udemy | Jul 2026 | ✅ **Completed** |
 | **STRIDE: Threat Modeling Step by Step** | Udemy | Feb 2026 | ✅ **Completed** |
 | **Introduction to Programming Using Python** | IBM | Sep 2025 | ✅ **Completed** |
 | **JavaScript** | Information Technology Specialists | Apr 2025 | ✅ **Completed** |
